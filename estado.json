@@ -1,11 +1,11 @@
 {
   "amanha": {
-    "data": "2026-12-22",
+    "data": "2026-12-23",
     "status": {
       "Paraguacu Paulista (SP)": "seco",
-      "Narandiba (SP)": "chuva",
-      "Passa Tempo (MS)": "chuva",
-      "Rio Brilhante (MS)": "chuva"
+      "Narandiba (SP)": "seco",
+      "Passa Tempo (MS)": "seco",
+      "Rio Brilhante (MS)": "seco"
     }
   },
   "relatorio_semana": "2026-12-14"
