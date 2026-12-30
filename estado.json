@@ -3,9 +3,9 @@
     "data": "2026-12-31",
     "status": {
       "Paraguacu Paulista (SP)": "seco",
-      "Narandiba (SP)": "chuva",
-      "Passa Tempo (MS)": "chuva",
-      "Rio Brilhante (MS)": "seco"
+      "Narandiba (SP)": "seco",
+      "Passa Tempo (MS)": "seco",
+      "Rio Brilhante (MS)": "chuva"
     }
   },
   "relatorio_semana": "2026-12-14"
